@@ -1,0 +1,18 @@
+{
+  "name": "htram-monitor-android",
+  "version": "1.0.0",
+  "description": "Android BLE monitor for Honeywell HTRAM-V1-W",
+  "scripts": {
+    "build": "node scripts/build-web.js",
+    "sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor-community/bluetooth-le": "^6.1.0",
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2",
+    "esbuild": "^0.24.0"
+  }
+}

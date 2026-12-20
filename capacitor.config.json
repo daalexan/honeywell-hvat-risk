@@ -1,0 +1,8 @@
+{
+  "appId": "com.honeywell.htram.monitor",
+  "appName": "HTRAM Monitor",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
